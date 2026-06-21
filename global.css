@@ -1,0 +1,191 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+:root {
+  /* Primary brand */
+  --lingua-purple: #6c4ef5;
+  --lingua-deep: #5b3bf6;
+  --lingua-blue: #4d8bff;
+  --lingua-green: #21c16b;
+
+  /* Semantic */
+  --success: #21c16b;
+  --warning: #ffc800;
+  --streak: #ff8a00;
+  --error: #ff4d4f;
+  --info: #4d8bff;
+
+  /* Neutrals */
+  --text-primary: #0d132b;
+  --text-secondary: #6b7280;
+  --border: #e5e7eb;
+  --surface: #f6f7fb;
+  --background: #ffffff;
+}
+
+/* Small utility helpers aligned to the design system */
+.card {
+  background-color: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(13, 19, 43, 0.06);
+  border: 1px solid var(--border);
+}
+
+.brand-gradient {
+  background-image: linear-gradient(
+    90deg,
+    var(--lingua-deep),
+    var(--lingua-purple)
+  );
+}
+
+.color-lingua-purple {
+  color: var(--lingua-purple);
+}
+
+.color-lingua-deep {
+  color: var(--lingua-deep);
+}
+
+.color-lingua-blue {
+  color: var(--lingua-blue);
+}
+
+.color-lingua-green {
+  color: var(--lingua-green);
+}
+
+/* Typography helpers */
+.font-poppins {
+  font-family:
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+}
+/* Typographic utility classes matching design spec */
+.typo__h1 {
+  font-family:
+    "Poppins-Bold",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 38px;
+}
+
+.typo__h2 {
+  font-family:
+    "Poppins-SemiBold",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 31px;
+}
+
+.typo__h3 {
+  font-family:
+    "Poppins-SemiBold",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.typo__h4 {
+  font-family:
+    "Poppins-Medium",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+}
+
+.typo__body-large {
+  font-family:
+    "Poppins-Regular",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.typo__body-medium {
+  font-family:
+    "Poppins-Regular",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.typo__body-small {
+  font-family:
+    "Poppins-Regular",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.typo__caption {
+  font-family:
+    "Poppins-Regular",
+    Poppins,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 16px;
+}
